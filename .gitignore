@@ -1,0 +1,7 @@
+# Dữ liệu lớn: tải bằng data/download_data.sh, không đẩy lên GitHub
+data/KG4SL/
+data/MVGCNiSL_AUG/
+*.npy
+*.pyc
+__pycache__/
+.ipynb_checkpoints/

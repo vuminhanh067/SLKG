@@ -1,0 +1,9 @@
+# Python >= 3.10. Đã chạy trên Python 3.13 + PyTorch 2.14 (Colab, GPU T4) và PyTorch 2.15 (CPU).
+# Cài PyTorch phù hợp GPU của bạn theo https://pytorch.org nếu cần bản CUDA.
+torch>=2.1
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+networkx>=3.0

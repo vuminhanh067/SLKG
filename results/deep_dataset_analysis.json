@@ -1,0 +1,240 @@
+{
+ "A_kg4sl": {
+  "entities_by_type": {
+   "Gen": 30852,
+   "Quá trình sinh học": 12703,
+   "Tác dụng phụ": 5702,
+   "Chức năng phân tử": 3203,
+   "Pathway": 2069,
+   "Hợp chất": 2065,
+   "Thành phần tế bào": 1670,
+   "Triệu chứng": 427,
+   "Mô giải phẫu": 400,
+   "Nhóm dược lý": 377,
+   "Bệnh": 136
+  },
+  "sl_graph": {
+   "nodes": 10004,
+   "edges": 36402,
+   "components": 92,
+   "largest_component": 9802,
+   "avg_clustering": 0.0977,
+   "pairs_touching_top10_genes": 0.2902,
+   "pairs_touching_top1pct_genes": 0.6144
+  },
+  "test_scenarios": {
+   "C1_both_seen": 14528,
+   "C2_one_seen": 33,
+   "C3_none_seen": 0
+  },
+  "test_positive_genes_seen_as_SL_in_train": {
+   "both": 11298,
+   "one": 3033,
+   "none": 230
+  },
+  "spearman_KGdegree_vs_SLdegree": 0.28,
+  "spearman_GOterms_vs_SLdegree": 0.222,
+  "genes_no_kg_edge": 0,
+  "single_feature_AUC": {
+   "Jaccard GO-CC": 0.5355,
+   "Số term CC chung": 0.5357,
+   "Jaccard GO-BP": 0.6283,
+   "Số term BP chung": 0.6347,
+   "Jaccard GO-MF": 0.546,
+   "Số term MF chung": 0.5468,
+   "Jaccard GO-PW": 0.545,
+   "Số term PW chung": 0.5453,
+   "Cạnh PPI trực tiếp": 0.4994,
+   "Jaccard hàng xóm PPI": 0.5666,
+   "Jaccard expression": 0.5804,
+   "Tổng số term GO của 2 gen": 0.7233,
+   "Tổng bậc PPI của 2 gen": 0.6895
+  }
+ },
+ "B_extension": {
+  "ppi": {
+   "genes_with_edge": 8778,
+   "median_degree": 9.0,
+   "max_degree": 8591,
+   "share_neighbors_truncated_at_32": 0.1615
+  },
+  "go_terms_per_gene": {
+   "CC": {
+    "median": 3.0,
+    "genes_zero": 3187
+   },
+   "BP": {
+    "median": 22.0,
+    "genes_zero": 1210
+   },
+   "MF": {
+    "median": 5.0,
+    "genes_zero": 2162
+   },
+   "PW": {
+    "median": 1.0,
+    "genes_zero": 3231
+   }
+  },
+  "kg_neighbors_truncated_at_64": 0.7605,
+  "kg_degree_median_SL_genes": 111.0,
+  "expression_nonzero_of_530": {
+   "median": 36.0,
+   "zero_genes": 79
+  }
+ },
+ "C_mvgcn": {
+  "shared_pairs": 70876,
+  "GI_corr_K562_Jurkat": {
+   "pearson": 0.223,
+   "spearman": 0.185
+  },
+  "SL_agreement_shared_pairs": {
+   "both": 81,
+   "only_K562": 839,
+   "only_Jurkat": 272
+  },
+  "K562": {
+   "graph_edge_enrichment": {
+    "PPI vật lý": {
+     "library_pairs_with_edge": 2593,
+     "SL_rate_with_edge": 0.0316,
+     "SL_rate_without": 0.0148,
+     "enrichment": 2.14,
+     "AUC_edge_only": 0.5142
+    },
+    "Tương tác di truyền": {
+     "library_pairs_with_edge": 2615,
+     "SL_rate_with_edge": 0.5656,
+     "SL_rate_without": 0.0005,
+     "enrichment": 1253.45,
+     "AUC_edge_only": 0.9798
+    },
+    "Đồng biểu hiện": {
+     "library_pairs_with_edge": 2671,
+     "SL_rate_with_edge": 0.0251,
+     "SL_rate_without": 0.0149,
+     "enrichment": 1.68,
+     "AUC_edge_only": 0.5088
+    },
+    "Đồng thiết yếu": {
+     "library_pairs_with_edge": 1796,
+     "SL_rate_with_edge": 0.0178,
+     "SL_rate_without": 0.0152,
+     "enrichment": 1.18,
+     "AUC_edge_only": 0.5016
+    }
+   },
+   "graph_overlap_jaccard_library_pairs": {
+    "PPI vật lý ~ Tương tác di truyền": 0.027,
+    "PPI vật lý ~ Đồng biểu hiện": 0.044,
+    "PPI vật lý ~ Đồng thiết yếu": 0.095,
+    "Tương tác di truyền ~ Đồng biểu hiện": 0.018,
+    "Tương tác di truyền ~ Đồng thiết yếu": 0.022,
+    "Đồng biểu hiện ~ Đồng thiết yếu": 0.016
+   },
+   "spearman_omics_vs_SLdegree": {
+    "exp": -0.026,
+    "cnv": -0.12,
+    "ess": -0.048
+   },
+   "test_SL_pairs_genes_with_train_SL": {
+    "both": 278,
+    "one": 33,
+    "none": 0
+   }
+  },
+  "Jurkat": {
+   "graph_edge_enrichment": {
+    "PPI vật lý": {
+     "library_pairs_with_edge": 1893,
+     "SL_rate_with_edge": 0.0106,
+     "SL_rate_without": 0.0048,
+     "enrichment": 2.18,
+     "AUC_edge_only": 0.5142
+    },
+    "Tương tác di truyền": {
+     "library_pairs_with_edge": 1890,
+     "SL_rate_with_edge": 0.191,
+     "SL_rate_without": 0.0002,
+     "enrichment": 1158.78,
+     "AUC_edge_only": 0.9736
+    },
+    "Đồng biểu hiện": {
+     "library_pairs_with_edge": 1805,
+     "SL_rate_with_edge": 0.0078,
+     "SL_rate_without": 0.0049,
+     "enrichment": 1.57,
+     "AUC_edge_only": 0.5067
+    },
+    "Đồng thiết yếu": {
+     "library_pairs_with_edge": 1660,
+     "SL_rate_with_edge": 0.0084,
+     "SL_rate_without": 0.0049,
+     "enrichment": 1.72,
+     "AUC_edge_only": 0.5077
+    }
+   },
+   "graph_overlap_jaccard_library_pairs": {
+    "PPI vật lý ~ Tương tác di truyền": 0.025,
+    "PPI vật lý ~ Đồng biểu hiện": 0.046,
+    "PPI vật lý ~ Đồng thiết yếu": 0.116,
+    "Tương tác di truyền ~ Đồng biểu hiện": 0.016,
+    "Tương tác di truyền ~ Đồng thiết yếu": 0.023,
+    "Đồng biểu hiện ~ Đồng thiết yếu": 0.013
+   },
+   "spearman_omics_vs_SLdegree": {
+    "exp": -0.0,
+    "cnv": 0.024,
+    "ess": -0.053
+   },
+   "test_SL_pairs_genes_with_train_SL": {
+    "both": 45,
+    "one": 15,
+    "none": 1
+   }
+  }
+ },
+ "D_tmgslp": {
+  "transe_shape": [
+   54012,
+   400
+  ],
+  "K562": {
+   "genes": 407,
+   "labelled_pairs_with_both_embeddings": {
+    "pairs": 82621,
+    "of": 100128,
+    "SL_covered": 1302,
+    "SL_total": 1523
+   },
+   "AUC_cosine_raw": 0.4991,
+   "AUC_cosine_aug40": 0.5052,
+   "AUC_cosine_aug80": 0.5054,
+   "AUC_cosine_aug100": 0.5,
+   "nodes_total": null,
+   "spearman_KGdegree_vs_cellSLdegree": 0.059,
+   "spearman_SynLethDBdegree_vs_cellSLdegree": 0.377
+  },
+  "Jurkat": {
+   "genes": 352,
+   "labelled_pairs_with_both_embeddings": {
+    "pairs": 61776,
+    "of": 74691,
+    "SL_covered": 329,
+    "SL_total": 373
+   },
+   "AUC_cosine_raw": 0.5115,
+   "AUC_cosine_aug40": 0.5155,
+   "AUC_cosine_aug80": 0.5018,
+   "AUC_cosine_aug100": 0.5,
+   "nodes_total": null,
+   "spearman_KGdegree_vs_cellSLdegree": 0.018,
+   "spearman_SynLethDBdegree_vs_cellSLdegree": 0.204
+  },
+  "entities_tsv_columns": [
+   "id",
+   "name"
+  ]
+ }
+}

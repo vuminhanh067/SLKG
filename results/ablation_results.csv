@@ -1,0 +1,8 @@
+experiment,best_epoch,val_AUC,AUC,F1,AUPR_AP
+baseline_kg_dot,14,0.9446,0.9444,0.8770,0.9548
+kg_plus_mlp_fusion,3,0.9371,0.9359,0.8778,0.9488
+kg_ppi,4,0.9395,0.9382,0.8629,0.9490
+kg_expression,6,0.9414,0.9401,0.8783,0.9490
+kg_go_sl_x_go,4,0.9453,0.9454,0.8837,0.9540
+full_no_pair_features,5,0.9438,0.9442,0.8808,0.9533
+full,4,0.9462,0.9457,0.8802,0.9543

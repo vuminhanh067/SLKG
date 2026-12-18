@@ -1,0 +1,24 @@
+{
+ "K562": {
+  "library_edges": 2615,
+  "SL_removed": 1479,
+  "SL_total": 1523,
+  "pct_SL_in_biogrid": 0.971,
+  "remaining_edges": 1136,
+  "remaining_GI_le_-2": 47,
+  "remaining_GI_ge_+2": 696,
+  "remaining_SL_in_other_cell": 263,
+  "remaining_edges_in_test": 247
+ },
+ "Jurkat": {
+  "library_edges": 1890,
+  "SL_removed": 361,
+  "SL_total": 373,
+  "pct_SL_in_biogrid": 0.968,
+  "remaining_edges": 1529,
+  "remaining_GI_le_-2": 110,
+  "remaining_GI_ge_+2": 339,
+  "remaining_SL_in_other_cell": 810,
+  "remaining_edges_in_test": 299
+ }
+}
